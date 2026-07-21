@@ -1,0 +1,5 @@
+venv/
+__pycache__/
+*.pyc
+yumfit.db
+.pytest_cache/

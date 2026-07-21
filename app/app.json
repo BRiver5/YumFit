@@ -1,0 +1,49 @@
+{
+  "expo": {
+    "name": "YumFit",
+    "slug": "yumfit",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "../release/creo/icon.png",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#FBF1E7",
+    "newArchEnabled": true,
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#FBF1E7",
+          "image": "../release/creo/icon.png",
+          "imageWidth": 160
+        }
+      ],
+      "expo-sqlite"
+    ],
+    "extra": {
+      "apiBaseUrl": ""
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yumfit.app"
+    },
+    "android": {
+      "package": "com.yumfit.app",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#FBF1E7",
+        "foregroundImage": "../release/creo/icon.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "permissions": [],
+      "blockedPermissions": [
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.SYSTEM_ALERT_WINDOW",
+        "android.permission.VIBRATE"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
